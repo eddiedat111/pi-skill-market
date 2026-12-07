@@ -1,0 +1,18 @@
+# Node / Next.js
+node_modules/
+.next/
+out/
+dist/
+*.log
+
+# Env & secrets — NEVER commit a real Pi Server API key
+.env
+.env.local
+.env.*.local
+
+# Runtime data (demo store). Seed data lives in lib/seed.ts and is re-created automatically.
+data/store.json
+
+# OS / editor
+.DS_Store
+.vscode/
